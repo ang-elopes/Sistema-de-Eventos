@@ -11,7 +11,7 @@ class Evento implements Serializable {
     private String descricao;
     private Usuario criador;
 
-    public Evento(String nome, String endereco, String categoria, String horario, String descricao, Usuario criador) {
+    public Evento(String nome, String idade, String endereco, String categoria, String horario, Usuario criador, String descricao) {
         this.nome = nome;
         this.endereco = endereco;
         this.categoria = categoria;
@@ -24,7 +24,7 @@ class Evento implements Serializable {
     public void setNome(String nome) { this.nome = nome; }
     public void setEndereco(String endereco) { this.endereco = endereco; }
     public void setCategoria(String categoria) { this.categoria = categoria; }
-    public void setHorario(String horario) { this.horario = horario; }
+    public void setHorario1(String horario) { this.horario = horario; }
     public void setDescricao(String descricao) { this.descricao = descricao; }
 
     @Override
@@ -36,4 +36,5 @@ class Evento implements Serializable {
                 "\nDescrição: " + descricao +
                 "\nCriado por: " + criador + "\n";
     }
+
 }

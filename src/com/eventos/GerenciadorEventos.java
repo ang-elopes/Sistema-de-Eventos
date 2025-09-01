@@ -53,7 +53,7 @@ public class GerenciadorEventos {
         evento.setNome(nome);
         evento.setEndereco(endereco);
         evento.setCategoria(categoria);
-        evento.setHorario(horario);
+        evento.setHorario1(horario);
         evento.setDescricao(descricao);
 
         salvarEventos();

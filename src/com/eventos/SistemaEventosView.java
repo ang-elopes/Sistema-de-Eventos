@@ -7,11 +7,11 @@ public class SistemaEventosView {
     private final Scanner sc = new Scanner(System.in);
 
     public void exibirMenu() {
-        System.out.println("\n--- Sistema de Eventos ---");
+        System.out.println("\n--- Bem vindo ao Sistema de Eventos ---");
         System.out.println("1. Cadastrar evento");
         System.out.println("2. Listar eventos");
         System.out.println("3. Buscar eventos por categoria");
-        System.out.println("4. Atualizar evento");
+        System.out.println("4. Modificar Evento");
         System.out.println("5. Remover evento");
         System.out.println("0. Sair");
         System.out.print("Escolha uma opção: ");

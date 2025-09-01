@@ -59,7 +59,7 @@ public class SistemaEventosController implements Serializable {
         String horario = view.lerString("Digite o horário: ");
         String descricao = view.lerString("Digite a descrição: ");
 
-        Evento evento = new Evento(nome, endereco, categoria, horario, descricao, usuario);
+        Evento evento = new Evento(nome, endereco, categoria, horario, descricao, usuario, descricao);
         gerenciador.adicionarEvento(evento);
     }
 
